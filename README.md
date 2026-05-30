@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👋 你好，我是坤
 
-<!--
-**lk330716599/lk330716599** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 帮普通人把话说清楚 🎤 | 股票实战 📈 | 自动化爱好者 🤖
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 在做什么
+
+- **口才表达内容创作** — 小红书「口才号」，分享说话技巧，帮普通人自信开口
+- **股票每日追踪** — 关注 A 股，每日复盘，数据驱动交易决策
+- **效率工具探索** — 用飞书机器人、自动化脚本让生活工作更省力
+
+### 🛠 工具箱
+
+`飞书` `Notion` `Git` `Python（学习中）` `Playwright`
+
+### 📫 联系我
+
+- 📧 Email: lk330716599@163.com
+- 欢迎交流口才表达、股票投资、效率工具相关话题
+
+---
+
+<sub>💡 *这个页面是 GitHub 个人主页，基于我的真实兴趣生成，持续更新中。*</sub>
